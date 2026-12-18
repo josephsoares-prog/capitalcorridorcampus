@@ -37,7 +37,9 @@
       /* The nav is a flex row with no narrow-screen rule on most blog posts.
          Let it wrap rather than push the page sideways. */
       "@media(max-width:760px){" +
-      "nav{flex-wrap:wrap;gap:12px 18px;justify-content:center}" +
+      /* Pages with their own menu button (home, offices, the 179/191 pages)
+         keep logo left and controls right; only the button-less navs centre. */
+      "nav:not(:has(.hamburger)){flex-wrap:wrap;gap:12px 18px;justify-content:center}" +
       "nav ul,nav .nav-links{flex-wrap:wrap;justify-content:center;gap:10px 16px;padding-left:0}" +
       /* The footer grid is an inline style, so this needs !important to reach it. */
       "footer>div[style*=grid]{grid-template-columns:1fr !important}" +
