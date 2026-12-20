@@ -11,66 +11,98 @@ Disallow: /_superseded_2026-08-28/
 # Search engine crawlers — explicit
 User-agent: Googlebot
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Bingbot
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: DuckDuckBot
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 # AI / LLM crawlers — explicitly ALLOWED
 # Capital Corridor Campus wants to be cited in AI-generated answers.
 User-agent: GPTBot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Applebot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 User-agent: CCBot
 Allow: /
 Disallow: /command-centre.html
+Disallow: /thank-you.html
+Disallow: /_superseded_2026-08-28/
 
 
 # Sitemaps
