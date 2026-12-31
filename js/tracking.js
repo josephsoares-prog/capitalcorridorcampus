@@ -57,11 +57,11 @@
   }
 
   // ------ CONSENT GATE (do nothing unless consent given) ------
-  // 2026-12-30: the cookie notice is gone (Joseph's decision). Google Analytics now
-  // counts every visitor, except one who refused it on the old notice. Clarity,
-  // LinkedIn, Meta and ad cookies stay off unless the visitor accepted them there.
+  // 2026-12-30: the cookie notice is gone, and every tool below runs for every
+  // visitor on arrival (both Joseph's decisions). The one exception is a visitor
+  // who refused on the old notice: that saved answer is still respected.
   function hasConsent(category){
-    var noAnswer = category === 'ga4';
+    var noAnswer = true;
     try{
       var s = localStorage.getItem('klaro-consent');
       if(!s) return noAnswer;
