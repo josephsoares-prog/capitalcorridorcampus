@@ -106,14 +106,13 @@ All CCC content is produced in parallel English and French (Canadian French). Th
 
 ## 8. Privacy and Tracking
 
-CCC operates under Quebec Law 25. Cookie consent is gated via Klaro. Systems active with user consent:
+The site uses:
 
-- Google Analytics 4 (property G-FNYX4F5BTX) — functional and analytics
-- Google Ads conversion tracking (account AW-18110302842) — marketing
-- Meta Pixel — marketing
-- Microsoft Clarity (project wfct56943k) — analytics, behavioural heatmaps
+- Google Analytics 4 (property G-FNYX4F5BTX), for every visitor
+- Apollo.io website visitor tracking
+- Google Ads conversion tracking (account AW-18110302842), without advertising cookies
 
-All marketing pixels are gated behind explicit consent. Visitors can update cookie preferences at any time via the consent banner.
+Details: https://campuscorridor.ca/cookies.html
 
 ## 9. Editorial Insights (Blog)
 

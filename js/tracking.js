@@ -57,10 +57,14 @@
   }
 
   // ------ CONSENT GATE (do nothing unless consent given) ------
+  // 2026-12-30: the cookie notice is gone (Joseph's decision). Google Analytics now
+  // counts every visitor, except one who refused it on the old notice. Clarity,
+  // LinkedIn, Meta and ad cookies stay off unless the visitor accepted them there.
   function hasConsent(category){
+    var noAnswer = category === 'ga4';
     try{
       var s = localStorage.getItem('klaro-consent');
-      if(!s) return false;
+      if(!s) return noAnswer;
       // Klaro writes this value URL-encoded:
       //   %7B%22ga4%22%3Atrue%2C%22clarity%22%3Atrue...
       // Parsing it without decoding throws, the catch below swallows the error,
@@ -74,8 +78,9 @@
         try{ s = decodeURIComponent(s); }catch(e){}
       }
       var parsed = JSON.parse(s);
-      return parsed && parsed[category] === true;
-    }catch(e){ return false; }
+      if(!parsed || typeof parsed[category] === 'undefined') return noAnswer;
+      return parsed[category] === true;
+    }catch(e){ return noAnswer; }
   }
 
   // ------ GA4 CUSTOM EVENTS ------
