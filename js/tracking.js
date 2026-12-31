@@ -35,6 +35,15 @@
     try{ return sessionStorage.getItem('ccc_ref') || null; }catch(e){ return null; }
   };
 
+  // ------ DEVICES LEFT OUT OF THE COUNT ------
+  // A browser marked on /my-device.html loads no counting or ad tool at all. The
+  // conversion helpers stay defined, and do nothing, so pages that call them still work.
+  // Every other visitor is counted exactly as before. Added 2026-12-31.
+  if(window.__nc){
+    window.cccFireLeadConversion = window.cccFirePurchaseConversion = window.cccFirePhoneConversion = function(){};
+    return;
+  }
+
   // ------ CONSENT MODE v2 BRIDGE ------
   // The <head> snippet on every page sets all consent types to 'denied' before
   // any Google tag loads. This pushes the 'update' once Klaro has an answer, so
