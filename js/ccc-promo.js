@@ -3,8 +3,9 @@
    Offer (Joseph, 2026-09-16): three months' free rent for the new tenant of the
    179 ground-floor street-level space (former salon) ONLY - not the rest of the
    building. Shown on every page, pointing to /179-ground-floor.html.
-   Terms (Joseph, 2026-09-16): lease signed by December 31, 2026; minimum
-   lease term five years. The card switches itself off after that date.
+   Terms (Joseph, 2026-09-16; date extended by Joseph 2026-12-30): lease signed
+   by March 31, 2027; minimum lease term five years. The card switches itself
+   off after that date.
    Loaded by ccc-ux.js, so it reaches every page without editing each one.
 
    Behaviour
@@ -17,7 +18,7 @@
 (function () {
   "use strict";
   var ACTIVE = true;
-  var END = Date.UTC(2027, 0, 1, 5, 0, 0); /* 2026-12-31 24:00 in Gatineau (EST, UTC-5) */
+  var END = Date.UTC(2027, 3, 1, 4, 0, 0); /* 2027-03-31 24:00 in Gatineau (EDT, UTC-4) */
   var DELAY_MS = 4000;
   var SNOOZE_DAYS = 7;
   var KEY = "ccc-promo-3mois-closed";
@@ -32,17 +33,17 @@
 
   var T = {
     en: {
-      tag: "Offer ends December 31, 2026",
+      tag: "Offer ends March 31, 2027",
       title: "3 months free rent",
-      body: "Street-level commercial space at 179 Promenade du Portage, Gatineau: about 1,200 sq ft, turnkey, ideal for a salon, spa, studio or shop. The new tenant pays no rent for the first three months. Lease signed by December 31, 2026; minimum term five years.",
+      body: "Street-level commercial space at 179 Promenade du Portage, Gatineau: about 1,200 sq ft, turnkey, ideal for a salon, spa, studio or shop. The new tenant pays no rent for the first three months. Lease signed by March 31, 2027; minimum term five years.",
       cta: "See the space",
       href: "/179-ground-floor.html?lang=en&ref=promo-3mois",
       close: "Close"
     },
     fr: {
-      tag: "Offre valide jusqu’au 31 décembre 2026",
+      tag: "Offre valide jusqu’au 31 mars 2027",
       title: "3 mois de loyer gratuit",
-      body: "Local commercial en vitrine au 179, promenade du Portage, à Gatineau : environ 1 200 pi² clé en main, idéal pour un salon, un spa, un studio ou une boutique. Le nouveau locataire ne paie aucun loyer pendant les trois premiers mois. Bail signé au plus tard le 31 décembre 2026, d’une durée minimale de cinq ans.",
+      body: "Local commercial en vitrine au 179, promenade du Portage, à Gatineau : environ 1 200 pi² clé en main, idéal pour un salon, un spa, un studio ou une boutique. Le nouveau locataire ne paie aucun loyer pendant les trois premiers mois. Bail signé au plus tard le 31 mars 2027, d’une durée minimale de cinq ans.",
       cta: "Voir le local",
       href: "/179-ground-floor.html?lang=fr&ref=promo-3mois",
       close: "Fermer"
